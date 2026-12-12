@@ -1,6 +1,6 @@
 {
   "region": "US",
-  "fetchedAt": "2026-11-11T21:54:09.530320+00:00",
+  "fetchedAt": "2026-12-12T03:30:45.639089+00:00",
   "source": "https://www.starbucks.com/apiproxy/v1/ordering/menu",
   "bases": [
     {
@@ -8896,72 +8896,6 @@
   ],
   "options": [
     {
-      "id": "40637",
-      "name": "Caffeine-Free",
-      "group": "Caffeine Options",
-      "formCode": "one",
-      "availability": "Available",
-      "portions": [
-        {
-          "sizeCode": "add",
-          "name": "Caffeine-Free",
-          "sku": "11180518"
-        }
-      ],
-      "unit": null,
-      "calories": null,
-      "ingredients": null,
-      "source": "https://www.starbucks.com/menu/product/2121342/iced",
-      "compatibleBases": [
-        "strawberry-acai",
-        "pink-drink"
-      ]
-    },
-    {
-      "id": "40638",
-      "name": "Extra Caffeine (Energy Refresher)",
-      "group": "Caffeine Options",
-      "formCode": "one",
-      "availability": "Available",
-      "portions": [
-        {
-          "sizeCode": "add",
-          "name": "Extra Caffeine (Energy Refresher)",
-          "sku": "11180519"
-        }
-      ],
-      "unit": null,
-      "calories": null,
-      "ingredients": null,
-      "source": "https://www.starbucks.com/menu/product/2121342/iced",
-      "compatibleBases": [
-        "strawberry-acai",
-        "pink-drink"
-      ]
-    },
-    {
-      "id": "27773",
-      "name": "Light Caffeine",
-      "group": "Caffeine Options",
-      "formCode": "one",
-      "availability": "Available",
-      "portions": [
-        {
-          "sizeCode": "add",
-          "name": "Light Caffeine",
-          "sku": "11180520"
-        }
-      ],
-      "unit": null,
-      "calories": null,
-      "ingredients": null,
-      "source": "https://www.starbucks.com/menu/product/2121342/iced",
-      "compatibleBases": [
-        "strawberry-acai",
-        "pink-drink"
-      ]
-    },
-    {
       "id": "92",
       "name": "Chai",
       "group": "Chai Teas",
@@ -9458,6 +9392,67 @@
           "sizeCode": "extra",
           "name": "Extra Matcha Cream Cold Foam",
           "sku": "11148537"
+        }
+      ],
+      "unit": null,
+      "calories": null,
+      "ingredients": null,
+      "source": "https://www.starbucks.com/menu/product/2121255/iced",
+      "compatibleBases": [
+        "cold-brew",
+        "americano",
+        "iced-coffee",
+        "green-tea",
+        "iced-latte",
+        "iced-mocha",
+        "iced-white-mocha",
+        "iced-macchiato",
+        "iced-flat-white",
+        "shaken-espresso",
+        "nitro",
+        "iced-chai",
+        "iced-matcha",
+        "black-tea",
+        "passion-tea",
+        "strawberry-acai",
+        "pink-drink",
+        "latte",
+        "mocha",
+        "white-mocha",
+        "macchiato",
+        "flat-white",
+        "cappuccino",
+        "hot-americano",
+        "chai",
+        "matcha"
+      ]
+    },
+    {
+      "id": "40886",
+      "name": "Melted Marshmallow Cold Foam",
+      "group": "Cold Foam",
+      "formCode": "modifier",
+      "availability": "Available",
+      "portions": [
+        {
+          "sizeCode": "extra",
+          "name": "Extra Melted Marshmallow Cold Foam",
+          "sku": "11193969"
+        },
+        {
+          "sizeCode": "light",
+          "name": "Light Melted Marshmallow Cold Foam",
+          "sku": "11193967"
+        },
+        {
+          "sizeCode": "no",
+          "name": "No Melted Marshmallow Cold Foam",
+          "sku": "11193966"
+        },
+        {
+          "sizeCode": "regular",
+          "name": "Melted Marshmallow Cold Foam",
+          "sku": "11193968"
         }
       ],
       "unit": null,
@@ -10635,6 +10630,7 @@
         "iced-macchiato",
         "iced-flat-white",
         "shaken-espresso",
+        "nitro",
         "iced-chai",
         "iced-matcha",
         "black-tea",
@@ -10678,6 +10674,7 @@
         "iced-macchiato",
         "iced-flat-white",
         "shaken-espresso",
+        "nitro",
         "iced-chai",
         "iced-matcha",
         "black-tea",
@@ -10721,6 +10718,7 @@
         "iced-macchiato",
         "iced-flat-white",
         "shaken-espresso",
+        "nitro",
         "iced-chai",
         "iced-matcha",
         "black-tea",
@@ -10764,6 +10762,7 @@
         "iced-macchiato",
         "iced-flat-white",
         "shaken-espresso",
+        "nitro",
         "iced-chai",
         "iced-matcha",
         "black-tea",
@@ -13389,7 +13388,8 @@
       "ingredients": null,
       "source": "https://www.starbucks.com/menu/product/2121342/iced",
       "compatibleBases": [
-        "strawberry-acai"
+        "strawberry-acai",
+        "pink-drink"
       ]
     },
     {
@@ -16503,6 +16503,62 @@
       ]
     },
     {
+      "id": "40888",
+      "name": "Crispy Cookie Topping",
+      "group": "Topping Options",
+      "formCode": "modifier",
+      "availability": "Available",
+      "portions": [
+        {
+          "sizeCode": "extra",
+          "name": "Extra Crispy Cookie Topping",
+          "sku": "11194066"
+        },
+        {
+          "sizeCode": "light",
+          "name": "Light Crispy Cookie Topping",
+          "sku": "11194064"
+        },
+        {
+          "sizeCode": "no",
+          "name": "No Crispy Cookie Topping",
+          "sku": "11194063"
+        },
+        {
+          "sizeCode": "regular",
+          "name": "Crispy Cookie Topping",
+          "sku": "11194065"
+        }
+      ],
+      "unit": null,
+      "calories": null,
+      "ingredients": null,
+      "source": "https://www.starbucks.com/menu/product/2121255/iced",
+      "compatibleBases": [
+        "cold-brew",
+        "americano",
+        "iced-coffee",
+        "iced-latte",
+        "iced-mocha",
+        "iced-white-mocha",
+        "iced-macchiato",
+        "iced-flat-white",
+        "shaken-espresso",
+        "nitro",
+        "iced-chai",
+        "iced-matcha",
+        "latte",
+        "mocha",
+        "white-mocha",
+        "macchiato",
+        "flat-white",
+        "cappuccino",
+        "hot-americano",
+        "chai",
+        "matcha"
+      ]
+    },
+    {
       "id": "2123909",
       "name": "Pecan Crunch Topping",
       "group": "Topping Options",
@@ -18666,6 +18722,6 @@
   "orderingSettings": {
     "maximumModifierAmount": 12,
     "source": "https://www.starbucks.com/menu",
-    "verifiedAt": "2026-11-11"
+    "verifiedAt": "2026-12-12"
   }
 }
